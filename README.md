@@ -46,3 +46,26 @@ From then on, it runs automatically at **8:15 AM IST, Monday–Friday** in the c
 ```bash
 python3 pre_market_briefing.py --dry-run
 ```
+
+---
+
+## Kotak Neo Daily Trade Recap (11:00 PM IST, Mon–Fri → Telegram)
+
+Runs in the cloud via [kotak-daily-recap.yml](.github/workflows/kotak-daily-recap.yml) at **11:00 PM IST (`17:30 UTC`)** so it captures both daytime NSE/BSE F&O trades and evening MCX Commodity trades.
+
+Add these 5 additional secrets in GitHub **Settings → Secrets and variables → Actions** (using the same values from your `/home/vinoth/Documents/journal/.env`):
+- `KOTAK_CONSUMER_KEY`
+- `KOTAK_MOBILE_NUMBER`
+- `KOTAK_UCC`
+- `KOTAK_MPIN`
+- `KOTAK_TOTP_SECRET`
+
+### Optional: Auto-Log Trades into Your `Journal_auto` Google Sheet
+1. Open your **Journal_auto** Google Sheet → **Extensions → Apps Script**.
+2. Replace the default code with [apps_script_gsheet.js](apps_script_gsheet.js) and change `"CHANGE_ME_SECRET"` to a secret phrase of your choice.
+3. Click **Deploy → New deployment → Web app** (*Execute as: Me*, *Who has access: Anyone*) and copy the Web App URL.
+4. Add two secrets in GitHub **Settings → Secrets and variables → Actions**:
+   - `GSHEET_WEBHOOK_URL` → the Web App URL
+   - `GSHEET_WEBHOOK_SECRET` → the same secret phrase
+
+
