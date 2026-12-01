@@ -2,8 +2,8 @@ name: Indian Pre-Market Briefing
 
 on:
   schedule:
-    # 02:45 UTC = 08:15 AM IST, Monday to Friday
-    - cron: "45 2 * * 1-5"
+    # 02:17 UTC = 07:47 AM IST, Monday to Friday (off-peak minute with buffer before 9:15 AM open)
+    - cron: "17 2 * * 1-5"
   workflow_dispatch:
 
 jobs:

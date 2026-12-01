@@ -1,6 +1,6 @@
 # Indian Pre-Market Briefing (Cloud-Scheduled → Telegram)
 
-Delivers your morning pre-market briefing straight to your Android phone via **Telegram** at **8:15 AM IST (Mon–Fri)**—even when your PC is turned off.
+Delivers your morning pre-market briefing straight to your Android phone via **Telegram** at **7:47 AM IST (Mon–Fri)**—even when your PC is turned off.
 
 ## What's Included in Every Briefing
 - **GIFT Nifty & Nifty 50 Setup:** Live GIFT Nifty quote, previous Nifty 50 close, and implied opening gap.
@@ -37,7 +37,7 @@ git push -u origin main
    - `TELEGRAM_CHAT_ID` → your numeric chat ID
 3. Go to the **Actions** tab → **Indian Pre-Market Briefing** → **Run workflow** to test it right away on your phone.
 
-From then on, it runs automatically at **8:15 AM IST, Monday–Friday** in the cloud.
+From then on, it runs automatically at **7:47 AM IST, Monday–Friday** in the cloud.
 
 ---
 
